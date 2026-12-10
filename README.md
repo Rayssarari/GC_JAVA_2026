@@ -5,5 +5,8 @@ Projetos desenvolvidos durante trajetória da trilha de Java, curso do Geração
 </p>
 
 ---
-Conquistas
- <img src="./assets/badges.png" width="700"/>
+## Conquistas
+ <img src="./assets/conquistas.png" width="700"/>
+
+
+---
